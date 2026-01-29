@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.example.foxtaming.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "FoxEntityMixin"
+  ],
+  "client": [],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

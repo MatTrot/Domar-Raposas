@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "foxtaming",
+  "version": "${version}",
+  "name": "Fox Taming Mod",
+  "description": "Permite domar raposas como você faz com lobos!",
+  "authors": [
+    "Você"
+  ],
+  "contact": {
+    "homepage": "",
+    "sources": ""
+  },
+  "license": "MIT",
+  "icon": "assets/foxtaming/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.foxtaming.FoxTamingMod"
+    ]
+  },
+  "mixins": [
+    "foxtaming.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
